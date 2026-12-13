@@ -1,0 +1,6 @@
+# Alias so webview_go builds on systems that only ship webkit2gtk-4.1.
+# webview_go hardcodes "pkg-config webkit2gtk-4.0" in its cgo directives, but its runtime dlopens libwebkit2gtk-4.1.so first, so the flags from 4.1 are correct.
+Name: webkit2gtk-4.0
+Description: WebKitGTK (compatibility alias for webkit2gtk-4.1)
+Version: 2.54.4
+Requires: webkit2gtk-4.1

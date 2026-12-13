@@ -14,3 +14,4 @@ Collection of various Go code: experiments, utilities, and demos.
 | [`bench-loop`](bench-loop) | Benchmarks comparing `b.Loop()` vs `b.N` iteration patterns. |
 | [`reflect_pretty_assertauto`](reflect_pretty_assertauto) | Demos comparing `reflect`, `fmt`, [`pretty`](https://pkg.go.dev/github.com/pierrre/pretty), and [`assertauto`](https://pkg.go.dev/github.com/pierrre/assert/assertauto) output. |
 | [`bug-proto-testify`](bug-proto-testify) | Reproduction of a `testify`/`proto.Equal` comparison bug. |
+| [`gui`](gui) | Image viewer benchmark rigs comparing 6 GUI libraries: Fyne, Wails, Gio, giu, webview, gotk3. |
