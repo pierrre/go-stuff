@@ -2,19 +2,15 @@ on: push
 jobs:
   ci:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: actions/setup-go@v7.1.0
         with:
           go-version: '1.27'
           check-latest: true
-      - name: "Install GUI dependencies"
-        run: sudo apt-get update && sudo apt-get install -y libgtk-3-dev libwebkit2gtk-4.1-dev xorg-dev libgl1-mesa-dev libwayland-dev libxkbcommon-dev
       - name: "Run CI"
-        run: make --warn-undefined-variables --no-print-directory GO_TAGS=production,webkit2_41 ci
-        env:
-          PKG_CONFIG_PATH: ${{ github.workspace }}/gui/webview/pkgconfig
+        run: make --warn-undefined-variables --no-print-directory ci
       - name: "Upload coverage"
         uses: actions/upload-artifact@v7
         with:

@@ -1,8 +1,4 @@
 version: "2"
-run:
-  build-tags:
-    - production
-    - webkit2_41
 linters:
   default: none
   enable:
