@@ -6,7 +6,7 @@ require (
 	github.com/pierrre/assert v0.16.0
 	github.com/pierrre/errors v0.19.1
 	github.com/pierrre/go-libs v0.41.7
-	github.com/pierrre/pretty v0.26.9
+	github.com/pierrre/pretty v0.27.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.51.0
 	golang.org/x/tools v0.54.0
